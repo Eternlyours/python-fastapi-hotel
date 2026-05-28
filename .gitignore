@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+env/
+.venv/
+venv/
+
+# Environment and local config
+.env
+.env.*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Uploads and runtime artifacts
+uploads/
+*.log
+
+# Docker / local admin data
+docker_access_credentials.txt
+
+# Rendered document artifacts
+.docx_render/
+docx_render_check/
+docx_render_prefinal/
+
+# Course text and generated documents
+*.docx
+chapter_conclusions.txt
+course_assets_list.txt
+course_working*.docx
+course_*.docx
+
+# Course generation helpers and inspections
+add_appendices_to_course.py
+build_course_doc.py
+build_course_prefinal_v3.py
+collect_citations.py
+collect_main_citations.py
+compact_appendices_rebuild.py
+compact_appendices_rebuild_v2.py
+find_appendices.py
+find_app_refs.py
+fix_course_prefinal.py
+inspect_course_reworked.py
+rework_course_full.py
+tmp_unicode_test.py
+update_intro_docx.py
+verify_cleanup.py
+verify_compact_course.py
+verify_compact_v2.py
+verify_course_tokens.py
+
+# Methodical and template materials for the course text
+method_bd.docx
+method_web.docx
+template_course.docx
